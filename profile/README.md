@@ -1,4 +1,4 @@
-# Željko Popov — Neuro-Symbolic Knowledge Graph, Ontology & AI Governance Catalog
+# Željko Popov — Knowledge & Graph Engineering
 
 ![Ontology](https://img.shields.io/badge/Ontology-BFO_2020_%7C_OWL_2_DL%2FRL_%7C_SKOS-1E3A8A?style=for-the-badge)
 ![Semantic Web](https://img.shields.io/badge/W3C_Stack-RDF--star_%7C_SHACL_%7C_SPARQL_1.1-0F766E?style=for-the-badge)
