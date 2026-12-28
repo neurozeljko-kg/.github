@@ -1,32 +1,75 @@
 <div align="center">
 
-# Željko Popov
-### Knowledge Graph & Ontology Engineering Portfolio
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e3a8a,35:7c3aed,70:db2777,100:059669&amp;height=145&amp;section=header&amp;text=Knowledge%20Graph%20%26%20Ontology%20Portfolio&amp;fontSize=27&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Executable%20W3C%20%C2%B7%20OMG%20%C2%B7%20ISO%20%C2%B7%20EDM%20Council%20Semantics&amp;descAlignY=62&amp;descSize=15" width="100%" alt="Knowledge Graph and Ontology Portfolio Banner" />
 
-*Executable **W3C · OMG · ISO · EDM Council** semantics — from formal OWL 2 DL/EL axioms and dual-store parity to semantic layers, FAIR governance, and automated CI evidence.*
+# Željko Popov
+
+<p>
+  <a href="https://github.com/neurozeljko-kg/hcls-bfo-cco-semantic-mesh/actions/workflows/ontoops-ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/neurozeljko-kg/hcls-bfo-cco-semantic-mesh/ontoops-ci.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=OntoOps%20CI&amp;labelColor=0F172A" alt="HCLS OntoOps CI" />
+  </a>
+  <img src="https://img.shields.io/badge/FAIR_Score-100%25_(16%2F16)-10B981?style=for-the-badge&amp;labelColor=064E3B" alt="FAIR 100%" />
+  <img src="https://img.shields.io/badge/RDF_%3D%3D_LPG-16%2F16_Parity-7C3AED?style=for-the-badge&amp;labelColor=2E1065" alt="RDF == LPG Parity" />
+  <img src="https://img.shields.io/badge/Public_Repos-5_Flagship_Platforms-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=1E3A8A" alt="5 Public Repositories" />
+</p>
+
+<p>
+  <a href="#featured-public-repositories"><img src="https://img.shields.io/badge/Repositories-1D4ED8?style=flat-square" alt="Repositories" /></a>
+  <a href="#core-engineering-coverage"><img src="https://img.shields.io/badge/Core_Coverage-0F766E?style=flat-square" alt="Core Coverage" /></a>
+  <a href="#verified-live-engine-evidence"><img src="https://img.shields.io/badge/Live_Evidence-7C3AED?style=flat-square" alt="Live Evidence" /></a>
+  <a href="#cross-portfolio-note"><img src="https://img.shields.io/badge/SAP_Companion-0FAAFF?style=flat-square&amp;logo=sap&amp;logoColor=white" alt="SAP Companion" /></a>
+</p>
 
 <br />
 
 <p>
-  <img src="https://img.shields.io/badge/OWL_2-DL_%26_EL-1f6feb?style=flat-square" alt="OWL 2 DL & EL" />
-  <img src="https://img.shields.io/badge/Upper_Ontologies-BFO_2020_%C2%B7_FIBO_%C2%B7_CCO-0f766e?style=flat-square" alt="BFO 2020 FIBO CCO" />
-  <img src="https://img.shields.io/badge/Validation-SHACL_%C2%B7_ShEx_%C2%B7_SWRL-2ea043?style=flat-square" alt="SHACL ShEx SWRL" />
-  <img src="https://img.shields.io/badge/Dual--Store-SPARQL_1.1_%C2%B7_Cypher-8957e5?style=flat-square" alt="SPARQL 1.1 Cypher" />
+  <img src="https://img.shields.io/badge/OWL_2_DL_%26_EL-1D4ED8?style=for-the-badge&amp;logo=w3c&amp;logoColor=white" alt="OWL 2 DL & EL" />
+  <img src="https://img.shields.io/badge/BFO_2020-0F766E?style=for-the-badge" alt="BFO 2020" />
+  <img src="https://img.shields.io/badge/CCO-0891B2?style=for-the-badge" alt="CCO" />
+  <img src="https://img.shields.io/badge/FIBO_MIREOT-4338CA?style=for-the-badge" alt="FIBO MIREOT" />
+  <img src="https://img.shields.io/badge/IOF_%26_DnS-0D9488?style=for-the-badge" alt="IOF & DnS" />
   <br />
-  <img src="https://img.shields.io/badge/Governance-FAIR_%C2%B7_DCAT_3_%C2%B7_SKOS--XL-0969da?style=flat-square" alt="FAIR DCAT 3 SKOS-XL" />
-  <img src="https://img.shields.io/badge/Serving_%26_Agents-FastAPI_%C2%B7_GraphQL_%C2%B7_MCP-334155?style=flat-square" alt="FastAPI GraphQL MCP" />
-  <img src="https://img.shields.io/badge/Enterprise_ERP-SAP_S%2F4HANA_%C2%B7_IDoc-1d4ed8?style=flat-square" alt="SAP S/4HANA IDoc" />
-  <a href="https://github.com/neurozeljko-kg/hcls-bfo-cco-semantic-mesh/actions/workflows/ontoops-ci.yml">
-    <img src="https://github.com/neurozeljko-kg/hcls-bfo-cco-semantic-mesh/actions/workflows/ontoops-ci.yml/badge.svg" alt="HCLS OntoOps CI" />
-  </a>
-</p>
-
-<p>
-  <a href="#featured-public-repositories"><b>Repositories</b></a> &nbsp;·&nbsp;
-  <a href="#semantic-architecture-map"><b>Architecture Map</b></a> &nbsp;·&nbsp;
-  <a href="#core-engineering-coverage"><b>Core Coverage</b></a> &nbsp;·&nbsp;
-  <a href="#verified-live-engine-evidence"><b>Live Evidence</b></a> &nbsp;·&nbsp;
-  <a href="#cross-portfolio-note"><b>SAP Companion</b></a>
+  <img src="https://img.shields.io/badge/RDF--star-2563EB?style=for-the-badge&amp;logo=w3c&amp;logoColor=white" alt="RDF-star" />
+  <img src="https://img.shields.io/badge/SKOS--XL-0284C7?style=for-the-badge" alt="SKOS-XL" />
+  <img src="https://img.shields.io/badge/DCAT_3-0369A1?style=for-the-badge" alt="DCAT 3" />
+  <img src="https://img.shields.io/badge/PROV--O-4F46E5?style=for-the-badge" alt="PROV-O" />
+  <img src="https://img.shields.io/badge/ODRL_2.2-CA8A04?style=for-the-badge" alt="ODRL 2.2" />
+  <br />
+  <img src="https://img.shields.io/badge/SHACL--AF-16A34A?style=for-the-badge" alt="SHACL-AF" />
+  <img src="https://img.shields.io/badge/ShEx-059669?style=for-the-badge" alt="ShEx" />
+  <img src="https://img.shields.io/badge/DL--Safe_SWRL-65A30D?style=for-the-badge" alt="DL-Safe SWRL" />
+  <img src="https://img.shields.io/badge/HermiT_%26_ELK-15803D?style=for-the-badge" alt="HermiT & ELK" />
+  <img src="https://img.shields.io/badge/DMN_1.3-D97706?style=for-the-badge" alt="DMN 1.3" />
+  <br />
+  <img src="https://img.shields.io/badge/SPARQL_1.1-7C3AED?style=for-the-badge" alt="SPARQL 1.1" />
+  <img src="https://img.shields.io/badge/Neo4j_5-008CC1?style=for-the-badge&amp;logo=neo4j&amp;logoColor=white" alt="Neo4j 5" />
+  <img src="https://img.shields.io/badge/Cypher-9333EA?style=for-the-badge" alt="Cypher" />
+  <img src="https://img.shields.io/badge/GraphDB_11.5-E11D48?style=for-the-badge" alt="GraphDB 11.5" />
+  <img src="https://img.shields.io/badge/Oxigraph-C026D3?style=for-the-badge" alt="Oxigraph" />
+  <br />
+  <img src="https://img.shields.io/badge/Ontop_OBDA-BE185D?style=for-the-badge" alt="Ontop OBDA" />
+  <img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge" alt="Delta Lake" />
+  <img src="https://img.shields.io/badge/DuckDB-FACC15?style=for-the-badge&amp;logo=duckdb&amp;logoColor=000000" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/dbt_MetricFlow-FF694B?style=for-the-badge&amp;logo=dbt&amp;logoColor=white" alt="dbt MetricFlow" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&amp;logo=snowflake&amp;logoColor=white" alt="Snowflake" />
+  <br />
+  <img src="https://img.shields.io/badge/OpenLineage-EA580C?style=for-the-badge" alt="OpenLineage" />
+  <img src="https://img.shields.io/badge/ODCS_v3-0D9488?style=for-the-badge" alt="ODCS v3" />
+  <img src="https://img.shields.io/badge/OpenAPI_3.1-6BA539?style=for-the-badge&amp;logo=openapiinitiative&amp;logoColor=white" alt="OpenAPI 3.1" />
+  <img src="https://img.shields.io/badge/AsyncAPI_3.0-7B1FA2?style=for-the-badge&amp;logo=asyncapi&amp;logoColor=white" alt="AsyncAPI 3.0" />
+  <img src="https://img.shields.io/badge/SAP_IDoc-0FAAFF?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP IDoc" />
+  <br />
+  <img src="https://img.shields.io/badge/HL7_FHIR_R5-DC2626?style=for-the-badge" alt="HL7 FHIR R5" />
+  <img src="https://img.shields.io/badge/ISO_IDMP-B91C1C?style=for-the-badge" alt="ISO IDMP" />
+  <img src="https://img.shields.io/badge/EU_MDR-9F1239?style=for-the-badge" alt="EU MDR" />
+  <img src="https://img.shields.io/badge/Hybrid_GraphRAG-4F46E5?style=for-the-badge" alt="Hybrid GraphRAG" />
+  <img src="https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge" alt="MCP" />
+  <br />
+  <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.12" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&amp;logo=graphql&amp;logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
 </p>
 
 </div>
@@ -92,43 +135,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## Semantic Architecture Map
-
-```mermaid
-flowchart TB
-    subgraph D["Industrial Domains · 5 Public Repositories"]
-        HCLS["HCLS Semantic Mesh\nBFO 2020 · CCO · OWL 2 EL"]
-        FIN["Capital Markets Dual KG\nFIBO MIREOT · OWL 2 DL"]
-        AGT["Agentic Reasoning\nOWL 2 DL + Punning · DMN 1.3"]
-        LOG["Cross-Border Logistics\nSAP IDoc · UN/EDIFACT"]
-        AUTO["Automotive Physical AI\nIOF · DnS · ODRL · RDF-star"]
-    end
-
-    subgraph S["Shared Semantic & Reasoning Core"]
-        ONT["Ontologies & Catalogs\nOWL 2 DL/EL · BFO · FIBO · CCO · PIDs"]
-        VOC["Vocabularies & Lineage\nSKOS-XL · DCAT 3 · PROV-O · OpenLineage"]
-        VAL["Quality & Policy Gates\nHermiT/ELK · SWRL · SHACL/AF · ShEx"]
-    end
-
-    subgraph P["Storage, Contracts & Delivery"]
-        STORE["Dual-Store Persistence\nGraphDB · Oxigraph · Neo4j · Delta · DuckDB"]
-        REG["Contracts & Semantic Layer\nOpenAPI · AsyncAPI · ODCS/ODPS · MetricFlow"]
-        API["Serving & AI Safety\nFastAPI · GraphQL · MCP · GraphRAG · NL2Query"]
-    end
-
-    D --> ONT
-    D --> VOC
-    ONT --> VAL
-    VOC --> VAL
-    VAL --> STORE
-    ONT --> REG
-    STORE --> REG
-    STORE --> API
-    REG --> API
-```
 
 ---
 
@@ -265,3 +271,5 @@ Enterprise ERP integration work (**SAP S/4HANA Clean Core · CPI · Event Mesh �
 <sub>Semantic Engineering &nbsp;·&nbsp; Async, Deliverables-Based Collaboration &nbsp;·&nbsp; <a href="https://github.com/neurozeljko">SAP BTP Companion</a></sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:059669,35:db2777,70:7c3aed,100:1e3a8a&amp;height=90&amp;section=footer" width="100%" alt="Footer Wave" />
