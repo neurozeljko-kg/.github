@@ -1,4 +1,5 @@
 <div align="center">
+
 # Željko Popov
 ### Knowledge Graph & Ontology Engineering Portfolio
 
