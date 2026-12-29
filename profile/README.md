@@ -64,10 +64,10 @@ Each repository targets a distinct industrial domain with executable schemas, ne
     <tr>
       <td valign="top">
         <b><a href="https://github.com/neurozeljko-kg/industrial-energy-cco-lpg-fabric">industrial-energy-cco-lpg-fabric</a></b><br />
-        <sub>Industrial Energy, C-RME &amp; ESG</sub>
+        <sub>Industrial Energy, C-RME &amp; ESG · MIT</sub>
       </td>
       <td valign="top">
-        BFO 2020, CCO, IOF Core, ISO 15926 / ISA-95, OWL 2 DL (3 TTL modules, 5/5 negative conflicts, offline catalogs), SSN/SOSA, OWL-Time, QUDT, GHG Protocol, SKOS (@en/@de, 4 schemes / 34 concepts, F1 = 1.0 vs. 0.2222), RDF-star (4/4 live in GraphDB Desktop), SHACL (12/12 isolated IND-01–IND-12), Multi-Spec Compiler (OData v4 / OpenAPI 3.1 / AsyncAPI 3.0 / ArchiMate–SysML XMI → 5 artifacts), Cross-Product ER (Delta Lake/Parquet), VKG / Ontop OBDA / pgvector / RML, Kafka (Avro/JSON), MongoDB mapper, Airflow (10 tasks), dbt, BPMN idempotent sync (pass2 = 0), Neo4j AuraDB (54N/60R live), 15 SPARQL + 15 Cypher (live) + 10 Gremlin, NetworkX (Louvain 7 / mod 0.6637), Hybrid Qdrant GraphRAG, NL2Query guard, JWT RBAC + tiered anonymizer (0 audit leaks), FastAPI v1.1.0, MCP (5 tools), A2A, Prometheus / OTel / OpenLineage, TypeScript client (5/5), Java OWL API (CI), Helm / Bicep / Terraform, 6 ADRs (H1–H10), 6-stage CI (54 pytest)
+        BFO 2020, CCO, IOF Core, ISO 15926 / ISA-95, OWL 2 DL (3 TTL modules, 5/5 negative conflicts, offline catalogs), SSN/SOSA, OWL-Time, QUDT, GHG Protocol, SKOS (@en/@de, 4 schemes / 34 concepts, F1 = 1.0 vs. 0.2222), RDF-star (4/4 live in GraphDB Desktop), SHACL (12/12 isolated IND-01–IND-12), Multi-Spec Compiler (OData v4 / OpenAPI 3.1 / AsyncAPI 3.0 / ArchiMate–SysML XMI → 5 artifacts), Cross-Product ER (Delta Lake/Parquet), VKG / Ontop OBDA / pgvector / RML, Kafka (Avro/JSON), MongoDB mapper, Airflow (10 tasks), dbt, BPMN idempotent sync (pass2 = 0), Neo4j AuraDB (54N/60R live), 15 SPARQL + 15 Cypher (live) + 10 Gremlin, NetworkX (Louvain 7 / mod 0.6637), Hybrid Qdrant GraphRAG, NL2Query guard, JWT RBAC + tiered anonymizer (0 audit leaks), FastAPI v1.1.0, MCP (5 tools), A2A, Prometheus / OTel / OpenLineage, TypeScript client (5/5), Java OWL API + HermiT &amp; ROBOT proofs (CI), Jena <code>riot</code> 5.1.0, Helm / Bicep / Terraform, 6 ADRs (H1–H10), 6-stage CI green (3m 47s, live Neo4j 5 &amp; Fuseki, 54 pytest)
       </td>
       <td valign="top">
         Multi-site digital twin (DE / CN / CZ), causal fault trees &amp; counterfactual <i>do</i>-calculus (FLT-005: −42.47%), supplier blast radius (17N), Scope 1/2/3 GHG &amp; Copernicus geo-hazards, partner/public sanitized exports
@@ -268,14 +268,14 @@ Each repository targets a distinct industrial domain with executable schemas, ne
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/neurozeljko-kg/industrial-energy-cco-lpg-fabric">industrial-energy-cco-lpg-fabric</a></b><br />
-      <sub>Live AuraDB + GraphDB Desktop · Phases 1–6 · <b>54 pytest</b> (4.79s) · <b>5/5 TS</b></sub>
+      <b><a href="https://github.com/neurozeljko-kg/industrial-energy-cco-lpg-fabric/actions/runs/52566780676">Industrial CI Run #52566780676</a></b><br />
+      <sub>Green in <b>3m 47s</b> · 6/6 stages (<code>e6be497</code>) · 1 artifact · Live AuraDB + GraphDB</sub>
       <ul>
-        <li>4 specs → 5 artifacts · 12/12 isolated SHACL · 5/5 OWL proofs</li>
-        <li>15/15 SPARQL · 15/15 Cypher (live) · 10/10 Gremlin</li>
-        <li><code>FLT-005</code>: <code>0.700206</code> → <code>0.402814</code> (−42.47%)</li>
-        <li>SKOS F1 = 1.0 vs. 0.2222 · BPMN pass2 = 0</li>
-        <li>Hybrid GraphRAG: 1.0 vs. 0.4167 vector recall</li>
+        <li>Stages 1–4: Jena <code>riot</code> 5.1.0, Java OWL API + HermiT, ROBOT proofs, Compiler, SHACL &amp; Terraform</li>
+        <li>Stages 5–6: Live Neo4j 5 &amp; Fuseki (RDF-star), Pytest, TS client, Helm &amp; Reports (54s)</li>
+        <li>4 specs → 5 artifacts · 12/12 isolated SHACL · 5/5 OWL proofs · 54 pytest / 5 TS tests</li>
+        <li>15/15 SPARQL · 15/15 Cypher (live AuraDB) · 10/10 Gremlin · 4/4 RDF-star</li>
+        <li><code>FLT-005</code>: <code>0.700206</code> → <code>0.402814</code> (−42.47%) · GraphRAG: 1.0 vs. 0.4167</li>
       </ul>
       <sub><i>GraphRAG measured over curated synthetic multi-hop manuals + LPG (Qdrant in-memory).</i></sub>
     </td>
